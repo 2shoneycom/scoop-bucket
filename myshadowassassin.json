@@ -1,0 +1,22 @@
+{
+    "version": "0.8.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/2shoneycom/myShadowAssassin/releases/download/v0.8.0/myshadowassassin_0.8.0_windows_amd64.zip",
+            "bin": [
+                "shadow.exe"
+            ],
+            "hash": "71081cacebbd54155cff55932307f69cea1a0836f308e6ec24397793948428af"
+        },
+        "arm64": {
+            "url": "https://github.com/2shoneycom/myShadowAssassin/releases/download/v0.8.0/myshadowassassin_0.8.0_windows_arm64.zip",
+            "bin": [
+                "shadow.exe"
+            ],
+            "hash": "e97ca9e53aa8c9948a7609b5abd46a73ba61bb318894f0bc7612d067ccd41977"
+        }
+    },
+    "homepage": "https://github.com/2shoneycom/myShadowAssassin",
+    "license": "MIT",
+    "description": "See what's hiding on your dev PC: installed packages with sizes, dev processes \u0026 ports, local AI models"
+}
