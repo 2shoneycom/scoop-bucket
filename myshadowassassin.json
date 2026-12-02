@@ -1,19 +1,19 @@
 {
-    "version": "0.8.1",
+    "version": "0.8.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/2shoneycom/myShadowAssassin/releases/download/v0.8.1/myshadowassassin_0.8.1_windows_amd64.zip",
+            "url": "https://github.com/2shoneycom/myShadowAssassin/releases/download/v0.8.2/myshadowassassin_0.8.2_windows_amd64.zip",
             "bin": [
                 "shadow.exe"
             ],
-            "hash": "634c13d976c20e9fc0f2ee99487b7abeeed9a79374c20f993849f31f78165202"
+            "hash": "e5a335b6a92dca02d2b051ae9eb22a2c51ac581ebaa7507167e56f5b964d07ff"
         },
         "arm64": {
-            "url": "https://github.com/2shoneycom/myShadowAssassin/releases/download/v0.8.1/myshadowassassin_0.8.1_windows_arm64.zip",
+            "url": "https://github.com/2shoneycom/myShadowAssassin/releases/download/v0.8.2/myshadowassassin_0.8.2_windows_arm64.zip",
             "bin": [
                 "shadow.exe"
             ],
-            "hash": "994d0c6daee6cf48ad7c49b75f5cd413db9f383f591bb89ef0e6b9fde2489379"
+            "hash": "362216832990314de6536b47f0839c34dc41139ee50b30a78d1fcf7dffccaad5"
         }
     },
     "homepage": "https://github.com/2shoneycom/myShadowAssassin",
